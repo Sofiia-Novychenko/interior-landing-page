@@ -1,4 +1,5 @@
 import React from "react";
+// спробуй ще подумати про fill="currentColor"
 
 function Icon({ name, className = "", ...props }) {
   return (
